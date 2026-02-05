@@ -1,0 +1,13 @@
+#version: '3.8'
+
+services:
+  h2go:
+    build: .
+    image: h2go:latest
+    restart: unless-stopped
+    container_name: h2go
+    ports:
+      - "8080:8080"
+    command: server --addr :8080 --secret testsecret
+    environment:
+      - TZ=Asia/Dhaka
