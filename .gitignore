@@ -9,7 +9,7 @@
 *.dylib
 
 # Built binary
-h2go
+/h2go
 
 # Test binary, built with `go test -c`
 *.test
